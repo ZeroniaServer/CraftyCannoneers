@@ -44,6 +44,9 @@
                 }
               ]
             ],
+            "minecraft:tooltip_display": {
+              "split_lines": false
+            },
             "minecraft:use_effects": {
               "can_sprint": true,
               "speed_multiplier": 1

@@ -37,8 +37,8 @@ function tutorial:initialize
 
 #probably unnecessary but in case of live updates while people are in parkour
 execute as @a[tag=inParkour] run function game:clearinventory
-execute as @a[tag=inParkour] run item replace entity @s hotbar.3 with nautilus_shell[item_model=carrot_on_a_stick,custom_name={translate:"parkour.restart",color:"green",bold:true,italic:false},custom_model_data={floats:[1.0f]},custom_data={Restart:1b,NoDrop:1b},tooltip_display={hidden_components:["unbreakable"]},consumable={has_consume_particles:false,sound:"intentionally_empty",consume_seconds:2147483647}]
-execute as @a[tag=inParkour] run item replace entity @s hotbar.5 with nautilus_shell[item_model=carrot_on_a_stick,unbreakable={},custom_name={translate:"parkour.quit",color:"red",bold:true,italic:false},custom_model_data={floats:[2.0f]},custom_data={Quit:1b,NoDrop:1b},tooltip_display={hidden_components:["unbreakable"]},consumable={has_consume_particles:false,sound:"intentionally_empty",consume_seconds:2147483647}]
+execute as @a[tag=inParkour] run item replace entity @s hotbar.3 with nautilus_shell[item_model=carrot_on_a_stick,custom_name={translate:"parkour.restart",color:"green",bold:true,italic:false},custom_model_data={floats:[1.0f]},custom_data={Restart:1b,NoDrop:1b},tooltip_display={hidden_components:["unbreakable"]},consumable={has_consume_particles:false,consume_seconds:2147483647}]
+execute as @a[tag=inParkour] run item replace entity @s hotbar.5 with nautilus_shell[item_model=carrot_on_a_stick,unbreakable={},custom_name={translate:"parkour.quit",color:"red",bold:true,italic:false},custom_model_data={floats:[2.0f]},custom_data={Quit:1b,NoDrop:1b},tooltip_display={hidden_components:["unbreakable"]},consumable={has_consume_particles:false,consume_seconds:2147483647}]
 
 #disable auto skull cache
 schedule clear lobby:credit/skullcache/start

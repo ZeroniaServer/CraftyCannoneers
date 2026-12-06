@@ -118,7 +118,10 @@ $loot $(function) loot \
                                     "color": "white"\
                                 }\
                             ]\
-                        ]\
+                        ],\
+                        "minecraft:tooltip_display": {\
+                            "split_lines": false\
+                        }\
                     }\
                 },\
                 {\
@@ -156,7 +159,8 @@ $loot $(function) loot \
                         "minecraft:tooltip_display": {\
                             "hidden_components": [\
                                 "minecraft:can_place_on"\
-                            ]\
+                            ],\
+                            "split_lines": false\
                         }\
                     },\
                     "condition": {\

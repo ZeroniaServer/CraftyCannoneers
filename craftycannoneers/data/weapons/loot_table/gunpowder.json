@@ -27,7 +27,10 @@
                   "color": "white"
                 }
               ]
-            ]
+            ],
+            "minecraft:tooltip_display": {
+              "split_lines": false
+            }
           }
         },
         {

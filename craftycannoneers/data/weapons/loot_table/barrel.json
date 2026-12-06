@@ -57,7 +57,8 @@
             "minecraft:tooltip_display": {
               "hidden_components": [
                 "minecraft:can_place_on"
-              ]
+              ],
+              "split_lines": false
             }
           }
         },

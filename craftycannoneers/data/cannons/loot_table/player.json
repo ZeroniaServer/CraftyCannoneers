@@ -63,7 +63,8 @@
               "hidden_components": [
                 "minecraft:attribute_modifiers",
                 "minecraft:unbreakable"
-              ]
+              ],
+              "split_lines": false
             }
           }
         },

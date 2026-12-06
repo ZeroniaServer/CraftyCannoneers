@@ -48,7 +48,10 @@
                   "color": "dark_purple"
                 }
               ]
-            ]
+            ],
+            "minecraft:tooltip_display": {
+              "split_lines": false
+            }
           }
         },
         {

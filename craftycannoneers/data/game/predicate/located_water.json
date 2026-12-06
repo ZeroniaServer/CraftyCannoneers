@@ -2,7 +2,7 @@
   "type": "minecraft:location_check",
   "predicate": {
     "fluid": {
-      "fluids": "#minecraft:water"
+      "fluids": "minecraft:water"
     }
   }
 }

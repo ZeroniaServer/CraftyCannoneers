@@ -45,7 +45,8 @@
               "hidden_components": [
                 "minecraft:unbreakable",
                 "minecraft:instrument"
-              ]
+              ],
+              "split_lines": false
             }
           }
         },

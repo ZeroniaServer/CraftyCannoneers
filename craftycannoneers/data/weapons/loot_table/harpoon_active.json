@@ -55,7 +55,8 @@
               "hidden_components": [
                 "minecraft:enchantments",
                 "minecraft:unbreakable"
-              ]
+              ],
+              "split_lines": false
             }
           }
         },

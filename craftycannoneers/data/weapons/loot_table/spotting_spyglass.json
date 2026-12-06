@@ -46,7 +46,8 @@
             "minecraft:tooltip_display": {
               "hidden_components": [
                 "minecraft:enchantments"
-              ]
+              ],
+              "split_lines": false
             }
           }
         }

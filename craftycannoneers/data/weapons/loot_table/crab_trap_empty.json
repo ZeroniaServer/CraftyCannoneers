@@ -42,6 +42,9 @@
                 }
               ]
             ],
+            "minecraft:tooltip_display": {
+              "split_lines": false
+            },
             "minecraft:entity_data": {
               "id": "minecraft:marker",
               "Tags": [

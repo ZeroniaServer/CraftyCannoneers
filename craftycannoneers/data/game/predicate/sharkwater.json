@@ -8,7 +8,7 @@
             "predicate": {
                 "movement_affected_by": {
                     "fluid": {
-                        "fluids": "#minecraft:water"
+                        "fluids": "minecraft:water"
                     }
                 }
             }
