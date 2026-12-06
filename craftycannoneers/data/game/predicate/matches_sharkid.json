@@ -12,8 +12,7 @@
         "type": "minecraft:fixed",
         "name": "$sharkid"
       },
-      "score": "CmdData",
-      "scale": 1
+      "score": "CmdData"
     },
     "max": {
       "type": "minecraft:score",
@@ -21,8 +20,7 @@
         "type": "minecraft:fixed",
         "name": "$sharkid"
       },
-      "score": "CmdData",
-      "scale": 1
+      "score": "CmdData"
     }
   }
 }
