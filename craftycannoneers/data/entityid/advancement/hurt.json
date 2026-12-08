@@ -18,7 +18,7 @@
         "damage": {
           "type": {
             "direct_entity": {
-              "entity_type": "spectral_arrow"
+              "entity_type": "snowball"
             }
           }
         }

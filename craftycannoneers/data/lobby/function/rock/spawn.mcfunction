@@ -8,9 +8,6 @@ execute if entity @s[tag=below] positioned 0.0 0 0.0 run summon marker ^ ^ ^1 {T
 tag @s[tag=above] remove above
 tag @s[tag=below] remove below
 
-# summon the projectile entity - spectral arrow with 0 glowing + piercing
-execute anchored eyes positioned ^ ^ ^0.1 summon spectral_arrow run function lobby:rock/arrow
-
 # set up snowball
 execute as @e[type=snowball,tag=!init,limit=1,sort=nearest] run data modify entity @s Motion set from entity @e[type=marker,tag=direction,limit=1] Pos
 execute as @e[type=snowball,tag=!init,limit=1,sort=nearest] run function lobby:rock/init
