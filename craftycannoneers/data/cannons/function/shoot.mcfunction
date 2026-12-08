@@ -120,7 +120,7 @@ scoreboard players reset $hitboat CmdData
 
 scoreboard players add @s[tag=BouncyCannonball,tag=Hit1,scores={gravity=..1000}] gravity 60
 
-execute on passengers on passengers if entity @s[type=snowball,tag=cbtracker] on origin run tag @s add curr
-execute on passengers if entity @s[type=snowball,tag=cbtracker] on origin run tp @e[type=marker,tag=cbmarker,tag=curr,limit=1] @s
-execute on passengers on passengers if entity @s[type=snowball,tag=cbtracker] on origin run tag @s remove curr
-execute at @s on passengers if entity @s[type=snowball,tag=cbtracker] on origin run tp @s[type=marker,tag=cbmarker] ~ ~ ~
+execute on passengers on passengers if entity @s[type=splash_potion,tag=cbtracker] on origin run tag @s add curr
+execute on passengers if entity @s[type=splash_potion,tag=cbtracker] on origin run tp @e[type=marker,tag=cbmarker,tag=curr,limit=1] @s
+execute on passengers on passengers if entity @s[type=splash_potion,tag=cbtracker] on origin run tag @s remove curr
+execute at @s on passengers if entity @s[type=splash_potion,tag=cbtracker] on origin run tp @s[type=marker,tag=cbmarker] ~ ~ ~
